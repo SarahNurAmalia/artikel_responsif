@@ -1,0 +1,142 @@
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+/* Body */
+body {
+font-family: Arial, sans-serif;
+line-height: 1.6;
+background: #f8fafc; /* abu sangat muda */
+color: #1e293b; /* abu gelap */
+}
+
+/* Header */
+header {
+background: #1e3a8a; /* biru tua */
+color: white;
+padding: 20px;
+text-align: center;
+}
+header h1 {
+margin-bottom: 10px;
+}
+header nav ul {
+list-style: none;
+}
+header nav ul li {
+display: inline;
+margin: 0 10px;
+}
+header nav ul li a {
+color: #bfdbfe; /* biru muda */
+text-decoration: none;
+}
+header nav ul li a:hover {
+color: #60a5fa; /* biru terang saat hover */
+}
+
+/* Main content */
+main {
+max-width: 900px;
+margin: 20px auto;
+padding: 0 15px;
+}
+
+/* Article */
+article {
+background: #fff;
+padding: 20px;
+border-radius: 6px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+margin-bottom: 20px;
+}
+article header {
+background: #1e3a8a; /* biru tua */
+color: white;
+padding: 15px;
+border-radius: 6px;
+margin-bottom: 15px;
+}
+article header h2 {
+margin-bottom: 10px;
+color: #ffffff; /* judul putih */
+}
+article header p {
+color: #dbeafe; /* biru muda untuk meta info */
+}
+article p {
+margin-bottom: 15px;
+text-align: justify;
+}
+
+/* Section */
+section {
+margin-top: 20px;
+}
+section h3 {
+margin-bottom: 10px;
+color: #2563eb; /* biru medium */
+}
+
+/* Figure */
+figure {
+margin: 20px 0;
+text-align: center;
+}
+figure img {
+max-width: 100%;
+border-radius: 6px;
+}
+figcaption {
+font-size: 0.9em;
+color: #475569;
+margin-top: 5px;
+}
+
+/* Aside */
+aside {
+background: #eff6ff; /* biru sangat muda */
+padding: 15px;
+margin-top: 20px;
+border-radius: 6px;
+border: 1px solid #bfdbfe;
+}
+aside h3 {
+margin-bottom: 10px;
+color: #1e3a8a; /* biru tua */
+}
+aside ul {
+list-style: none;
+}
+aside ul li {
+margin-bottom: 8px;
+}
+aside ul li a {
+text-decoration: none;
+color: #2563eb; /* biru medium */
+}
+aside ul li a:hover {
+text-decoration: underline;
+color: #3b82f6; /* biru terang */
+}
+
+/* Footer */
+footer {
+background: #1e3a8a; /* biru tua */
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 30px;
+}
+footer h3 {
+margin-bottom: 10px;
+color: #bfdbfe; /* biru muda */
+}
+footer p {
+margin: 5px 0;
+color: #e0f2fe; /* biru pastel */
+}
